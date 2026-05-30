@@ -1,0 +1,6 @@
+{
+  "name": "Jonny Propiedades",
+  "description": "Aplicación inmobiliaria interactiva para buscar y filtrar propiedades por ubicación, precio y características.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
